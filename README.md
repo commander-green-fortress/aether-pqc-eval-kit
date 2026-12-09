@@ -40,6 +40,8 @@ Verified against **9/9 official NIST FIPS 204 ACVP test vectors** (0 deviations)
 
 - `include/aether_support.h` — Unified Black Box Host Support & Health ABI (`GFT-API-03 V1.3`, ABI `1.0.0`): device discovery, health telemetry, Silicon DNA Gatekeeper, Key Firewall, and synchronous Emergency Zeroize.
 - `include/aether_v14_api.h` — Public C API for AETHER V14-TURBO raw binary ML-DSA-87 KeyGen, Sign, Verify, and asynchronous multi-core batch dispatch.
+- `include/aether_pqc_api.h` — Public C API for AETHER V13-APEX raw binary ML-KEM-1024 KeyGen, Encaps, Decaps, and on-chip 96x URAM288 Key Vault commands.
+- `include/aether_wraith_api.h` — Public C API for AETHER WRAITH V11 domain selection and 1024-bit raw binary PCIS burst dataflow.
 - `manifests/SHA256SUMS.txt` — Cryptographic SHA-256 digests for sealed AWS F2 hardware release bundles and stripped host runtime SDK artifacts.
 - `SECURITY.md` — Black Box security boundary, air-gapped operation policy, and explicit SCA/TVLA scope.
 

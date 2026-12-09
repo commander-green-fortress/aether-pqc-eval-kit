@@ -4,7 +4,15 @@ d41ac4ac8c5e84441b5245c526c1cbc19f2043d7460bb4db2f5588f95b2be77c  2026_12_02-151
 8c7323599f04e6dc30ef7171d1d4d8408f1e1d4f242cc1a2710f8b2f5ff51d80  2026_11_28-151015.Developer_CL.tar  # AETHER V13-APEX (48x ML-KEM-1024)
 6352cc2b1ef90654c7f058f4fb6743341127fa44f19980f4ff1d0d2af75e6122  2026_11_20-143359.Developer_CL.tar  # AETHER WRAITH V11 (HBM Core)
 
-# Sealed Stripped Black Box Host Runtime SDK (AETHER V14-TURBO, GFT-API-03 V1.3)
+# Sealed Stripped Black Box Host Runtime SDKs (Unified GFT-API-03 V1.3 / ABI 1.0.0)
 5952ffe26433d140bb191e81f0fb79de61f833d840ddb1eca242f6523ca55667  aether_v14_turbo_f2_runtime_blackbox.tar.gz
 09e5c2feee660df63e58361514ef3ab5729c17d8787201fbeafe42887a81651a  libaether_v14.so
 4cf51d189bfbc1e8e9c7cce9a6d8f6d4e0efb828b5a41df25ab481aa4b9ebe7c  aether_v14_selftest
+
+f8008130d9fba86966209f025eb9c3a3989c652d96173cd5c0e098fb5f290d78  aether_v13_apex_f2_runtime_blackbox.tar.gz
+1dea104ee19fe3c6feeb9942be3227e10dba861c758de0279ae4e22fa44940f0  libaether_pqc.so
+a0c29ad52b89db1f6ba163b93ce3c40adb360b7374c55a23e8a1d8de20e44e60  aether_pqc_selftest
+
+4e8a2af6c41893890ae8f3049da32f102e3cb13d21358c6427708c3c90bd3bcc  aether_wraith_v11_f2_runtime_blackbox.tar.gz
+d69fe96fb852abe3acab7dd2fbffa6e1bd09b7725416bf0c3113f2ceac72033b  libaether_wraith.so
+ae0b3c330bfda801b8777eb6d31d8b5036bbb7128cb8e92ae3283d5cc26686f9  wraith_selftest
