@@ -1,7 +1,7 @@
 # AETHER PQC & Cryptographic Silicon IP — Public Evaluation Kit
 
 **Green Fortress Technologies LLC** (Wyoming, USA)  
-**Portal & Gated AFI Evaluation:** https://green-fortress.org | **LinkedIn:** https://www.linkedin.com/company/green-fortress-technologies-llc  
+**Portal & Gated AFI Evaluation:** https://green-fortress.org | **LinkedIn:** https://www.linkedin.com/company/green-fortress-technologies
 **Licensing & Engineering:** petros.daras@green-fortress.org | **Support:** support@green-fortress.org
 
 This repository contains the public host ABI headers (`include/`), release integrity manifests (`manifests/SHA256SUMS.txt`), and verified post-route silicon specifications for the **AETHER** FPGA accelerator portfolio targeting **AWS EC2 F2 (`xcvu47p`)** and **AMD Alveo U250 (`xcu250`)**.
