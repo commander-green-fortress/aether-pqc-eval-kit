@@ -1,10 +1,10 @@
 # AETHER PQC & Cryptographic Silicon IP — Public Evaluation Kit
 
 **Green Fortress Technologies LLC** (Wyoming, USA)  
-**Portal & Gated AFI Evaluation:** https://green-fortress.org  
+**Portal & Gated AFI Evaluation:** https://green-fortress.org | **LinkedIn:** https://www.linkedin.com/company/green-fortress-technologies-llc  
 **Licensing & Engineering:** petros.daras@green-fortress.org | **Support:** support@green-fortress.org
 
-This repository contains the public **Zone B** host ABI headers (`include/`), release integrity manifests (`manifests/SHA256SUMS.txt`), and verified post-route silicon specifications for the **AETHER** FPGA accelerator portfolio targeting **AWS EC2 F2 (`xcvu47p`)** and **AMD Alveo U250 (`xcu250`)**.
+This repository contains the public host ABI headers (`include/`), release integrity manifests (`manifests/SHA256SUMS.txt`), and verified post-route silicon specifications for the **AETHER** FPGA accelerator portfolio targeting **AWS EC2 F2 (`xcvu47p`)** and **AMD Alveo U250 (`xcu250`)**.
 
 All core SystemVerilog RTL, custom arithmetic pipelines, and internal register maps remain strictly quarantined under our Black Box delivery model. Customers integrate exclusively via encrypted AWS AFIs (`agfi-*`) or device-locked bitstreams and stripped host runtime libraries (`libaether_*.so`).
 
@@ -44,6 +44,7 @@ Verified against **9/9 official NIST FIPS 204 ACVP test vectors** (0 deviations)
 - `include/aether_wraith_api.h` — Public C API for AETHER WRAITH V11 domain selection and 1024-bit raw binary PCIS burst dataflow.
 - `manifests/SHA256SUMS.txt` — Cryptographic SHA-256 digests for sealed AWS F2 hardware release bundles and stripped host runtime SDK artifacts.
 - `SECURITY.md` — Black Box security boundary, air-gapped operation policy, and explicit SCA/TVLA scope.
+- `docs/Green_Fortress_AETHER_Silicon_IP_Portfolio_V2.pdf` — Public 10-slide AETHER Silicon IP Portfolio Overview (250 MHz post-route summary, licensing tracks, and 14-day evaluation workflow).
 
 ---
 
